@@ -1,0 +1,17 @@
+{
+  "name": "todo-app-server",
+  "version": "1.0.0",
+  "description": "Todo List 后端 REST API，数据持久化到本地 JSON 文件",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=16.7.0"
+  },
+  "license": "MIT"
+}

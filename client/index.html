@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>📝 Todo List</h1>
+      <p class="subtitle">简单待办事项管理</p>
+    </header>
+
+    <form id="todo-form" class="todo-form" autocomplete="off">
+      <input
+        type="text"
+        id="todo-input"
+        placeholder="输入新的待办事项，回车添加…"
+        maxlength="200"
+        required
+      />
+      <button type="submit" id="add-btn">添加</button>
+    </form>
+
+    <p id="status-bar" class="status-bar" role="status" aria-live="polite"></p>
+
+    <ul id="todo-list" class="todo-list">
+      <li id="empty-tip" class="empty-tip" hidden>🎉 暂无待办事项，添加一条吧</li>
+    </ul>
+
+    <footer class="app-footer">
+      <span id="todo-count">共 0 项</span>
+      <span id="todo-remaining">未完成 0 项</span>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
