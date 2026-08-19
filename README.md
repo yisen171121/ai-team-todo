@@ -7,7 +7,7 @@
 
 ## 🧑‍💻 本项目的开发方式：AgentTeams 多智能体团队
 
-本项目由 **AgentTeams（多智能体开发团队）** 协作完成。AgentTeams 是一种以 LLM 智能体作为团队成员、由队长（Captain）统一指挥的协作开发模式。
+本项目由 **Deepseek Harness**上的**AgentTeams（多智能体开发团队）** 协作完成。AgentTeams 是一种以 LLM 智能体作为团队成员、由队长（Captain）统一指挥的协作开发模式。
 
 ### 团队成员
 
